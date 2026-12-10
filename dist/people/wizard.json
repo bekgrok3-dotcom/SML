@@ -1,0 +1,70 @@
+{
+ "clips": {
+  "standing 1h magic attack 01": {
+   "frames": 69,
+   "seconds": 2.3
+  },
+  "standing 2h magic attack 01": {
+   "frames": 80,
+   "seconds": 2.667
+  },
+  "standing block idle": {
+   "frames": 83,
+   "seconds": 2.767
+  },
+  "standing idle": {
+   "frames": 56,
+   "seconds": 1.867
+  },
+  "standing jump running": {
+   "frames": 32,
+   "seconds": 1.067
+  },
+  "standing react death backward": {
+   "frames": 109,
+   "seconds": 3.633
+  },
+  "standing react small from front": {
+   "frames": 35,
+   "seconds": 1.167
+  },
+  "standing run back": {
+   "frames": 19,
+   "seconds": 0.633
+  },
+  "standing run forward": {
+   "frames": 22,
+   "seconds": 0.733
+  },
+  "standing run left": {
+   "frames": 23,
+   "seconds": 0.767
+  },
+  "standing run right": {
+   "frames": 23,
+   "seconds": 0.767
+  },
+  "standing sprint forward": {
+   "frames": 17,
+   "seconds": 0.567
+  },
+  "standing walk back": {
+   "frames": 36,
+   "seconds": 1.2
+  },
+  "standing walk forward": {
+   "frames": 34,
+   "seconds": 1.133
+  },
+  "standing walk left": {
+   "frames": 35,
+   "seconds": 1.167
+  },
+  "standing walk right": {
+   "frames": 36,
+   "seconds": 1.2
+  }
+ },
+ "crown": 2.038,
+ "tris": 13799
+}
